@@ -16,6 +16,6 @@ This repository only hosts the release builds used by the built-in auto updater.
 
 Source code: [oracleidt/lemni-srcds](https://github.com/oracleidt/lemni-srcds)
 
-Free for noncommercial use under the [PolyForm Noncommercial License 1.0.0](LICENSE.md). Commercial use, including selling hosting, requires permission from Oracle.
+Free to use for your own servers, including servers with donations or VIP perks. Game server hosting providers may not offer, preinstall or resell Lemni SRCDS without written permission from Oracle. See [LICENSE.md](LICENSE.md) (PolyForm Noncommercial 1.0.0 with an additional permission) and [THIRD_PARTY_LICENSES.txt](THIRD_PARTY_LICENSES.txt).
 
 Not affiliated with Facepunch Studios or Valve. Garry's Mod is a trademark of Facepunch Studios.

@@ -1,5 +1,25 @@
 Required Notice: Copyright (c) 2026 Oracle (https://github.com/oracleidt)
 
+Additional Permission
+
+In addition to the PolyForm Noncommercial License 1.0.0 below, Oracle grants
+the following permission:
+
+You may run Lemni SRCDS for your own game servers, and modify it for that
+purpose, even if those servers accept donations or sell memberships, ranks,
+in-game items or other perks. This permission is for server owners and
+communities running their own servers.
+
+This permission does not cover game server hosting providers. Offering,
+preinstalling, bundling, reselling or otherwise providing Lemni SRCDS to
+customers as part of a hosting service, paid or free, is not allowed without a
+separate written license from Oracle. Contact: https://github.com/oracleidt
+
+Lemni SRCDS includes third-party software under its own licenses, listed in
+THIRD_PARTY_LICENSES.txt.
+
+------------------------------------------------------------------------------
+
 # PolyForm Noncommercial License 1.0.0
 
 <https://polyformproject.org/licenses/noncommercial/1.0.0>
