@@ -19,6 +19,7 @@ This repository only hosts the release builds used by the built-in auto updater.
 | --- | --- |
 | `windows.zip` | Windows 64-bit build |
 | `linux.zip` | Linux 64-bit build |
+| `windows.zip.sig`, `linux.zip.sig` | Ed25519 signatures, checked by the server before installing an update |
 | `version.txt` | Current version |
 
 Source code, installation guide and lemni.ini reference: [oracleidt/lemni-srcds](https://github.com/oracleidt/lemni-srcds)
