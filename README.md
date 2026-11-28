@@ -6,6 +6,12 @@
 
 <p align="center">Release CDN for Lemni SRCDS, a high performance Garry's Mod dedicated server.</p>
 
+<p align="center">
+  <a href="https://lemnisrcds.com/">Website</a> |
+  <a href="https://github.com/oracleidt/lemni-srcds">Source code and documentation</a> |
+  <a href="https://github.com/oracleidt/lemni-srcds/tree/main/patch-notes">Patch notes</a>
+</p>
+
 This repository only hosts the release builds used by the built-in auto updater.
 
 | File | Description |
@@ -14,7 +20,7 @@ This repository only hosts the release builds used by the built-in auto updater.
 | `linux.zip` | Linux 64-bit build |
 | `version.txt` | Current version |
 
-Source code: [oracleidt/lemni-srcds](https://github.com/oracleidt/lemni-srcds)
+Source code, installation guide and lemni.ini reference: [oracleidt/lemni-srcds](https://github.com/oracleidt/lemni-srcds)
 
 Free to use for your own servers, including servers with donations or VIP perks. Game server hosting providers may not offer, preinstall or resell Lemni SRCDS without written permission from Oracle. See [LICENSE.md](LICENSE.md) (PolyForm Noncommercial 1.0.0 with an additional permission) and [THIRD_PARTY_LICENSES.txt](THIRD_PARTY_LICENSES.txt).
 
